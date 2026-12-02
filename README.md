@@ -2,7 +2,7 @@
 
 Code, labs, assignments and notes from my courses at BRAC University (BSc, Computer Science).
 
-This is an archive of my coursework from 2023 to 2026, uploaded to GitHub in November 2026. Commit dates follow the original file dates, so the history shows when the work was actually done.
+This is an archive of my coursework. Commit dates follow the original file dates, so the history shows when the work was actually done.
 
 | Course | Title | Files |
 |---|---|---|
